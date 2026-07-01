@@ -1,0 +1,7 @@
+.venv/
+media/
+__pycache__/
+docker-compose.yml
+db.sqlite3
+.env
+.DS_Store
